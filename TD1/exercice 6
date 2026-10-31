@@ -1,0 +1,4 @@
+prénom=input("veuillez saisir votre prénom :" )
+nom=input("veuillez saisir votre nom :")
+age=input("veuillez saisir votre age :")
+print("<< je m'appelle",prénom,nom,"et j'ai",age,"ans.")

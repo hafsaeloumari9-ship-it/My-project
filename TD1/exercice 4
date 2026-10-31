@@ -1,0 +1,2 @@
+nomber=int(input("veuillez saisir un nomber :"))
+print("la valeur de nombre :",nomber)

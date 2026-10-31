@@ -1,0 +1,3 @@
+a=int(input("veuillez saisir la valeur de a:"))
+b=a
+print("la valeur de b :",b)
