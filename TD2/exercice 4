@@ -1,0 +1,5 @@
+age=int(input("veuillez saisir votre age :"))
+if age>18 :
+    print("personne majeure .")
+else :
+    print("personne mineure .")    

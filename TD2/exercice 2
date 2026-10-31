@@ -1,0 +1,5 @@
+n=int(input("veuillez saisir la valeur de n :"))
+if n%2==0 :
+    print("le nombre est pair.")
+else:
+    print("le nombre est impair.")    

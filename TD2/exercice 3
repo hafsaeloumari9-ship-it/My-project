@@ -1,0 +1,5 @@
+n=int(input("veuillez saisir la valeur de n:"))
+if n<0 :
+    print("la valeur absolue de n:",-n)
+else :
+    print("la valeur absolue de n:",n)    

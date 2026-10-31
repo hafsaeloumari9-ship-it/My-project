@@ -1,0 +1,11 @@
+a=int(input("veuillez saisir la valeur de 1ére nombre :"))
+b=int(input("veuillez saisir la valeur de 2éme nombre :"))
+if b>a :
+    a=b
+b=int(input("veuillez saisir la valeur de 3éme nombre :"))
+if b>a :
+    a=b
+b=int(input("veuillez saisir la valeur de 4éme nombre :"))
+if b>a :        
+    a=b 
+    print("la valeur de plus grand nombre est :",a)   

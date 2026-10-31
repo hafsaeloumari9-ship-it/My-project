@@ -1,0 +1,6 @@
+L=int(input("veuillez saisir la longueur d'un rectangle :"))
+l=int(input("veuillez saisir la largeur d'un rectangle :"))
+if L==l :
+    print("il s'agit d'un carré.")
+else:
+    print("il s'agit d'un rectagle.")
