@@ -1,2 +1,0 @@
-montant=int(input("veuillez saisir un montant en dirhams marocains :"))
-print("la montant en euros :",montant/10)
