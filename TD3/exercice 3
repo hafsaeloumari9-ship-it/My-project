@@ -1,0 +1,5 @@
+n=input("taper un nombre :")
+s=0
+for i in n :
+    s=s+1
+print("le nombre de chiffre est :",s)    

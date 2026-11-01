@@ -1,0 +1,5 @@
+chaine=input("taper un nom :")
+Mj=""
+for c in chaine :
+    Mj=Mj+c.upper()
+print("la chaine en majuscule est :",Mj)

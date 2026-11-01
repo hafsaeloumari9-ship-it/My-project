@@ -1,0 +1,3 @@
+i=int(input("veuillez saisir un entier :"))
+for j in range(1,11):
+    print("le tableau de multiplication de ",i,"est :",i,"*",j,"=",i*j)

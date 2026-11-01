@@ -1,0 +1,5 @@
+inv=""
+chaine=input("taper un nom :")
+for i in chaine :
+    inv=i+inv   
+print("la chaine inverser est :",inv)    

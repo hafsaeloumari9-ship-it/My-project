@@ -1,0 +1,4 @@
+chaine=input("entrez une chaine :")
+caractere=input("entrez le caractere :")
+nomber_occurrences=chaine.count(caractere)
+print("le caractere",caractere,"apparait",nomber_occurrences,"fois dans la chaine .")
