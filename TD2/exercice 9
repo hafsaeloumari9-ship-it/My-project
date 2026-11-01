@@ -1,0 +1,10 @@
+caractere=input("veuillez saisir un caractere :")
+if len(caractere) != 1:
+	print("Erreur : Veuillez saisir un seul caractère.")
+else:
+    if caractere.isupper():
+        print("Le caractère est en majuscule.")
+    elif caractere.islower():
+        print("Le caractère est  en minuscule.")
+	else:
+		print(" Autre caractère. ")	
