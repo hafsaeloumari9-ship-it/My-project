@@ -1,0 +1,6 @@
+L=int(input("veuillez saisir la longeur d'un rectangle :"))
+l=int(input("veuillez saisir la largeur du rectangle :"))
+aire=L*l
+périmètre=2*(L+l)
+print("l'aire du rectangle :",aire)
+print("le périmètre du rectangle :",périmètre)
