@@ -1,4 +1,4 @@
-def est_palindrome(chaine: stc) -> bool :
+def est_palindrome(chaine:str) -> bool :
     chaine_nettoyee=chaine.lower().replace(" ","")
     return chaine_nettoyee==chaine_nettoyee[::-1] 
 if __name__=="__main__":
