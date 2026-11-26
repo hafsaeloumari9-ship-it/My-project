@@ -1,0 +1,11 @@
+nomber_str=input("veuillez saisir un nomber entire positif :")
+number =int(nomber_str)
+puissance=len(nomber_str)
+somme_puissances=0
+for chiffre_char in nomber_str :
+    chiffre=int(chiffre_char)
+    somme_puissances += chiffre**puissance
+if somme_puissances == number:
+    print(number,"est un nombre d'Armstrong")   
+else:
+    print(number,"n'est pas un nombre d'Armstrong")    

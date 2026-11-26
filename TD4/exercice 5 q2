@@ -1,0 +1,7 @@
+N=int(input("veuillez saisir un valeur maximale N : "))
+print("les nombres d'Armstrong entre 1 et",N,"sont :")
+for nombre in range(1, N+1):
+    i_str=str(i)
+    puissance=len(i_str)
+    somme_puissances=0
+    for chiffre_char in i_str :

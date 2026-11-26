@@ -1,0 +1,9 @@
+nombre=int(input("veuillez saisir un nombre entier positif:"))
+s=0
+for i in range(1,nombre):
+    if nombre%i==0:
+        s=s+i
+if s==nombre:
+    print("le nombre est parfait")
+else :
+    print("le nombre n'est pas parfait")

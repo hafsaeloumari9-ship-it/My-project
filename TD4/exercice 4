@@ -1,0 +1,18 @@
+chaine_principale = input("Veuillez saisir une chaîne de caractères : ")
+motif ="thon"
+text = chaine_principale.lower()
+recherche = motif.lower()
+n=len(text)
+m=len(recherche)
+trouve=False
+for i in range(n-m+1):
+    correspondance=True
+    for j in range(m):
+        if text[i+j]!=recherche[j]:
+            correspondance=False
+            break
+if correspondance:
+    print("le motif",motif,"est trouvé à la position",i,"dans", chaine_principale )
+    trouve=True
+if not trouve:
+    print("le motif",motif,"n'est pas trouvé dans", chaine_principale )        

@@ -1,0 +1,16 @@
+def compresser_chaine(chaine):
+    if not chaine:
+        return ""
+    resultat = ""
+    compteur = 1
+    for i in range(len(chaine) - 1):
+        if chaine[i] == chaine[i + 1]:
+            compteur += 1
+        else:
+            resultat+=chaine[i]+str(compteur)
+            compteur = 1
+    resultat+=chaine[-1]+str(compteur)
+    return resultat
+chaine_entree = input("Veuillez saisir une chaîne de caractères : ")
+print("chaine entree:", chaine_entree)
+print("resultat affiche:", compresser_chaine(chaine_entree))
