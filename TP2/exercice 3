@@ -1,25 +1,28 @@
 appareil_1 = (72, 75, 78, 80)
 appareil_2 = (74, 76, 79, 82)
-appareil_1[0]<appareil_2[0]
-appareil_1[1]<appareil_2[1]
-appareil_1[2]<appareil_2[2]
-appareil_1[3]<appareil_2[3]
-print("appareil_1[0]<appareil_2[0] :", appareil_1[0]<appareil_2[0])
-print("appareil_1[1]<appareil_2[1] :",appareil_1[1]<appareil_2[1])
-print("appareil_1[2]<appareil_2[2] :",appareil_1[2]<appareil_2[2])
-print("appareil_1[3]<appareil_2[3] :",appareil_1[3]<appareil_2[3])
-appareil_3=appareil_1+appareil_2
-print(appareil_1[0])
-print(appareil_1[1])
-print(appareil_1[2])
-print(appareil_1[3])
-print(appareil_2[0])
-print(appareil_2[1])
-print(appareil_2[2])
-print(appareil_2[3])
-print("la moyenne de appareil_1 :",sum(appareil_1)/len(appareil_1))
-print("la moyenne de appareil_2 :",sum(appareil_2)/len(appareil_2))
+appareil_1 = (72, 75, 78, 80)
+appareil_2 = (74, 76, 79, 82) 
+identiques = True
+if len(appareil_1) != len(appareil_2):
+    identiques = False
+else:
+    for i in range(len(appareil_1)):
+        if appareil_1[i] != appareil_2[i]:
+            identiques = False
+            break  
+print("1. Comparaison de deux tuples :",identiques)
+print("2. un troisième tuple contenant toutes les mesures :",appareil_1+appareil_2)
+print("3.appariel_1 :",appareil_1[0])
+print("appariel_1 :",appareil_1[1])
+print("appariel_1 :",appareil_1[2])
+print("appariel_1 :",appareil_1[3])
+print("3.appariel_2 :",appareil_2[0])
+print("3.appariel_2 :",appareil_2[1])
+print("3.appariel_2  :",appareil_2[2])
+print("3.appariel_2 :",appareil_2[3])
+print("4. la moyenne des mesures de appariel_1 :",sum(appareil_1)/len(appareil_1))
+print("4. la moyenne des mesures de appariel_2 :",sum(appareil_2)/len(appareil_2))
 if sum(appareil_1)/len(appareil_1)<sum(appareil_2)/len(appareil_2) :
-    print("la moyenne plus élevée c'est appareil_2")
+      print("5. moyenne appareil_2 est plus elevee .")
 else :
-    print("la moyenne plus élevée c'est appareil_1")    
+      print("5. moyenne appareil_1 est plus elevee .")
