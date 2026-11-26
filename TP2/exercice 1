@@ -1,0 +1,10 @@
+patient = ("P001", "Ahmed", 25, 1.75, 70.5)
+print(patient)
+print("identifiant du patient :",patient[0])
+print("nom du patient :",patient[1])
+print("son age :",patient[2])
+print("sa taille et son poids :",patient[3],"et",patient[4])
+print("le nombre d'éléments du tuple :",len(patient))
+x="Ahmed" in patient
+print("Ahmed existe dans le tuple :",x)
+#patient[2]=30  #on constate ERREUR

@@ -1,0 +1,25 @@
+appareil_1 = (72, 75, 78, 80)
+appareil_2 = (74, 76, 79, 82)
+appareil_1[0]<appareil_2[0]
+appareil_1[1]<appareil_2[1]
+appareil_1[2]<appareil_2[2]
+appareil_1[3]<appareil_2[3]
+print("appareil_1[0]<appareil_2[0] :", appareil_1[0]<appareil_2[0])
+print("appareil_1[1]<appareil_2[1] :",appareil_1[1]<appareil_2[1])
+print("appareil_1[2]<appareil_2[2] :",appareil_1[2]<appareil_2[2])
+print("appareil_1[3]<appareil_2[3] :",appareil_1[3]<appareil_2[3])
+appareil_3=appareil_1+appareil_2
+print(appareil_1[0])
+print(appareil_1[1])
+print(appareil_1[2])
+print(appareil_1[3])
+print(appareil_2[0])
+print(appareil_2[1])
+print(appareil_2[2])
+print(appareil_2[3])
+print("la moyenne de appareil_1 :",sum(appareil_1)/len(appareil_1))
+print("la moyenne de appareil_2 :",sum(appareil_2)/len(appareil_2))
+if sum(appareil_1)/len(appareil_1)<sum(appareil_2)/len(appareil_2) :
+    print("la moyenne plus élevée c'est appareil_2")
+else :
+    print("la moyenne plus élevée c'est appareil_1")    
