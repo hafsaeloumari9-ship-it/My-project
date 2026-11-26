@@ -1,14 +1,14 @@
 ID = ["EQ001","EQ002", "EQ003","EQ002","EQ004","EQ001","EQ005", "EQ003"]
 ID_ensemble=set(ID)
-print("les identifiants uniquement :",ID_ensemble)
-print("le nombre d'identifiants uniques :",len(ID_ensemble))
-print("le nombre d'éléments de la liste :",len(ID))
+print("1. les identifiants uniquement :",ID_ensemble)
+print("2. le nombre d'identifiants uniques :",len(ID_ensemble))
+print("3. le nombre d'éléments de la liste :",len(ID))
 if len(ID)>len(ID_ensemble) :
-    print("le nombre d'éléments de la liste est supérieur à celle de l'ensemble .")
+    print("4. le nombre d'éléments de la liste est supérieur à celle de l'ensemble .")
 else :
-    print("le nombre d'éléments de la liste est inférieur à celle de l'ensemble .")    
+    print("4. le nombre d'éléments de la liste est inférieur à celle de l'ensemble .")    
 doublons=[]
 for identifiant in ID_ensemble :
     if ID.count(identifiant)>1 :
         doublons.append(identifiant)
-print("Identifiants apparaissant plusieurs fois :", doublons)            
+print("5. Identifiants apparaissant plusieurs fois :", doublons)            

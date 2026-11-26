@@ -1,0 +1,8 @@
+groupe_A = {"Python", "C", "SQL", "Git"}
+groupe_B = {"Python", "Java", "SQL", "Linux"}
+print("1. les compétences communes :",groupe_A.intersection(groupe_B))
+print("2. les compétences propres au groupe A :",groupe_A.difference(groupe_B))
+print("3. les compétences propres au groupe B :",groupe_B.difference(groupe_A))
+print("4. toutes les compétences disponibles :",groupe_A.union(groupe_B))
+identique=groupe_A.issuperset(groupe_B)
+print("5. le groupe A possède toutes les compétences du groupe B :",identique)            

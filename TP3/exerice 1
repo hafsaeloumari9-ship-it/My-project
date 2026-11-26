@@ -1,14 +1,16 @@
 service_A = {"P001", "P002", "P003", "P004", "P005"}
 service_B = {"P003", "P004", "P006", "P007"}
-print("Patients du service A :",service_A)
-print("Patients du service B :",service_B)
-communs= service_A.intersection(service_B)
-print("Patients suivis par les deux services :",communs )
-patients_seulement_A = service_A.difference(service_B)
-print("Patients suivis uniquement par le service A :", patients_seulement_A)
-patients_seulement_B=service_B.difference(service_A)
-print("Patients suivis uniquement par le service B :", patients_seulement_B)
-tous_patients=service_A.union(service_B)
-print("Tous les patients suivis par au moins un service :",tous_patients)
-nomber_totale=len(tous_patients)
-print("le nombre total de patients distincts :",nomber_totale)
+print("1. Patients du service A :",service_A)
+print("2. Patients du service B :",service_B)
+service_A = {"P001", "P002", "P003", "P004", "P005"} 
+service_B = {"P003", "P004", "P006", "P007"} 
+service_A.intersection(service_B)
+print("3. les patients suivis par les deux services :",service_A.intersection(service_B))
+service_A.difference(service_B)
+print("4. les patients suivis uniquement par le service A :",service_A.difference(service_B))
+service_B.difference(service_A)
+print("5. les patients suivis uniquement par le service B :",service_B.difference(service_A))
+print("6. tous les patients suivis par au moins un des deux services :",service_A.union(service_B) )
+print("7. Calculer le nombre total de patients distincts :",len(service_A.union(service_B)))
+
+
