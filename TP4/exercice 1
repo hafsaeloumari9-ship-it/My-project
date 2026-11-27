@@ -1,0 +1,16 @@
+patient={"Identifiant":"P001", "Nom":"Ahmed", "Âge":"25", "Taille":"1.75 m", "Poids":"70.5 kg"," Groupe_sanguin":"O+"}
+print("1. le dictionnaire complet :",patient)
+print("2. le nom du patient :",patient["Nom"])
+print("3. son age :",patient["Âge"])
+print("4. son group sanguin :",patient[" Groupe_sanguin"])
+patient["Poids"]=72.0
+print("5. modifion le Poids :",patient["Poids"])
+patient["sexe"]="M"
+print("6. Ajoutons une clé avec sa valeur :",patient)
+del patient["Taille"]
+print("7. supprimons la clé Taille :",patient)
+print("8. Affichage de toutes les clés :",list(patient.keys()))
+print("9. Affichage de toutes les valeurs :",list(patient.values()))
+for cle,valeur in patient.items():
+    print("10.",f"  {cle}:{valeur}")
+
