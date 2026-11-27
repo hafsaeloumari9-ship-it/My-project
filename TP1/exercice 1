@@ -1,21 +1,19 @@
 températures=[36.8,37.1,37.5,38.2,37.9,37.4]
 print("1. La liste des températures est :", températures)
-températures=[36.8,37.1,37.5,38.2,37.9,37.4]
-print(" la première température est :", températures[-6])
-print(" la dernière température est :", températures[-1])
-print("La température enregistrée à la troisième heure est :", températures[2])
+print("2. la première température est :", températures[0])
+print("2. la dernière température est :", températures[-1])
+print("3. La température enregistrée à la troisième heure est :", températures[2])
 températures.append(37.2)
-print(températures)
+print(("4. ajoutant une nouvelle température est :", températures))
 températures[1]=37.0
-print( températures)
-print(" la liste de la température est :", températures)
+print( "5. modification de la 2 éme température :",températures)
 températures.remove(38.2)
-print(" après suppression de la température 38.2 :", températures)
+print("6. après suppression de la température 38.2 :", températures)
 taille=len(températures)
-print("le nombre de températures enregistrées est :", taille)
-print("la température moyenne est :", sum(températures)/len(températures))
-print("la température minimale est :", min(températures))
-print("la température maximale est :", max(températures))
+print("7. le nombre de températures enregistrées est :", taille)
+print("8. la température moyenne est :", sum(températures)/len(températures))
+print("9. la température minimale est :", min(températures))
+print("9. la température maximale est :", max(températures))
 sup_37_5=[t for t in températures if t>37.5]
-print("la liste des températures supérieures à 37.5 °C est :", sup_37_5)
+print("10. la liste des températures supérieures à 37.5 °C est :", sup_37_5)
 
