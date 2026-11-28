@@ -1,0 +1,8 @@
+identifiant = "p001-2026"
+print("1. Affichage la chaîne initiale  :",identifiant)
+print("2. Supprimer les espaces au début et à la fin :",identifiant.strip())
+print("3. Convertir en majuscules",identifiant.upper())
+print("4. Remplacer le tiret par un underscore :",identifiant.replace("-", "_"))
+print("5. Vérifier si la chaîne commence par 'P001' :",identifiant.startswith("P001"))
+print("6. Vérifier si la chaîne contient '2026' :","2026" in identifiant)
+print("7. Afficher le résultat final :",identifiant)
