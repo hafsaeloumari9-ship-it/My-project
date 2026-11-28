@@ -1,0 +1,12 @@
+equipements = {"ECG001": "Fonctionnel","IRM001": "En maintenance","SCN001":"Fonctionnel","ECH001": "Hors service"}
+print("1. Affichage de tous les équipements :",equipements)
+print("2. Affichage l'état de l'équipement 'IRM001' :",equipements["IRM001"])
+equipements["DEF001"]="Fonctionnel"
+print("3. Ajoutons un nouvel équipement :",equipements)
+equipements["ECH001"]="En maintenance"
+print("4. Modification de l'état de 'ECH001' :",equipements["ECH001"])
+del equipements["SCN001"]
+print("5. Supprimant l'équipement 'SCN001' :",equipements)
+print("6. Affichage uniquement de les équipements fonctionnels :",equipements["ECG001"])
+print("7. Comptant le nombre total d'équipements :",len(equipements))
+print("8. Comptant le nombre d'équipements fonctionnels :",len(equipements["ECG001"]))

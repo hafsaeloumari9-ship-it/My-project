@@ -1,0 +1,14 @@
+constantes = {"temperature": 37.2, "frequence_cardiaque": 78, "frequence_respiratoire": 16,"saturation_oxygene": 98}
+print("1. Affichage toutes les constantes :",constantes)
+print("2. Affichage de la température :",constantes["temperature"])
+constantes["frequence_cardiaque"]=82
+print("3. Modification la fréquence cardiaque :",constantes["frequence_cardiaque"])
+constantes["pression_arterielle"]=120
+print("4. Ajoutons une nouvelle constante :",constantes)
+print("5. Clés et valeurs :")
+for cle,valeur in constantes.items():
+    print(f" -{cle} : {valeur} ")
+moyenne=sum(constantes.values())/len(constantes.values())    
+print("6. la moyenne des valeurs numériques du dictionnaire :",moyenne)
+nom_constants=list(constantes.keys())
+print("7. une liste contenant uniquement les noms des constantes :",nom_constants)

@@ -1,0 +1,22 @@
+patients = { 
+    "P001": { "nom": "Ahmed", "age": 25, "temperature": 37.1 }, 
+"P002": {"nom": "Sara", "age": 30, "temperature": 36.8 },
+ "P003": { "nom": "Youssef","age": 40, "temperature": 37.5 }}
+print("1. Affichage les informations de tous les patients :",patients)
+print("2. Affichage le nom du patient 'P002' :",patients["P002"]["nom"])
+print("3. Affichage la température du patient 'P003' :",patients["P003"]["temperature"])
+patients["P004"]={"nom":"hafsa","age":18,"temperature":35}
+print("4. Ajoutant un quatrième patient :",patients["P004"])
+patients["P001"]["age"]=35
+print("5. Modifions l'âge du patient 'P001' :",patients["P001"]["age"])
+total =0
+for patient in patients.values() :
+    total +=patient["temperature"]
+moyenne=total/len(patients)
+print("6. la température moyenne des patients :",moyenne)    
+for code,patient in patients.items() :
+    if patient["temperature"]>37.0 :
+       print("7. les patients dont la température enregistrée est supérieure à 37.0 :",code,patient["nom"])
+print("8. le nombre total de patients :",len(patients))
+
+
