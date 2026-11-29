@@ -4,9 +4,9 @@ Frequence cardiaque : 78
 Resultat : Normal"""
 print( "1. Affichage le rapport complet :",rapport)
 print("2. Compte le nombre de caractères :",len(rapport))
-print("3. Compte le nombre de fois où ECG apparaît",rapport.count("ECG"))
+print("3. Compte le nombre de fois où ECG apparaît :",rapport.count("ECG"))
 print("4. Vérifie si le rapport contient Normal :","Normal" in rapport)
 rapport = rapport.replace("Normal", "A vérifier")
-print("5. Remplace Normal par A vérifier",rapport)
+print("5. Remplace Normal par A vérifier :",rapport)
 lignes = rapport.splitlines()
-print("6. Séparer le rapport en lignes",lignes)
+print("6. Séparer le rapport en lignes :",lignes)
