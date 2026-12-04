@@ -1,0 +1,8 @@
+texte=input("veuillez entre une phras :")
+print("1. la phras en majuscule :",texte.upper())
+print("2. la phras en minuscule :",texte.lower())
+print("3. le nombre de caractères :",len(texte))
+print("4. le nombre de mots :",len(texte.split()))
+print("5. le nombre de voyelles :",sum(1 for c in texte if c.lower() in 'aeiouy'))
+print("6. les mots séparément :",texte.split())
+print("7. le mot plus long :",max(texte.split(), key=len))
