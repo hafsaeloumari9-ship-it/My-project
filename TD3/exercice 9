@@ -1,0 +1,9 @@
+def est_palindrome(chaine: stc) -> bool :
+    chaine_nettoyee=chaine.lower().replace(" ","")
+    return chaine_nettoyee==chaine_nettoyee[::-1] 
+if __name__=="__main__":
+    texte=input("veuillez saisir une chaine de caractere :")
+if est_palindrome(texte):  
+    print("la chaine est un palindrome")
+else:
+    print("la chaine n'est pas un palindrome") 
