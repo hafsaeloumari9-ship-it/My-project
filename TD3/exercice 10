@@ -1,0 +1,6 @@
+chaine =input("entrez une chaine de caracteres :")
+caractere_uniques = ""
+for caractere in chaine :
+    if caractere not in caractere_uniques :
+        caractere_uniques+=caractere
+print("caractere uniques conserves :",caractere_uniques) 
