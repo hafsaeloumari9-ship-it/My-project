@@ -6,5 +6,5 @@ else:
         print("Le caractère est en majuscule.")
     elif caractere.islower():
         print("Le caractère est  en minuscule.")
-	else:
-		print(" Autre caractère. ")	
+    else:
+          print(" Autre caractère. ")	
